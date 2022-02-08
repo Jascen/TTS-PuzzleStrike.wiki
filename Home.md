@@ -11,10 +11,10 @@
 - Helpful Links
 
 # Scripted Features
-- [Host Window / Game Settings](../Game-Settings)
-- [New Game Window](../New-Game-Window)
-- [Tools Window](../Tools-Window)
-- [Scoreboard Window](../Scoreboard-Window)
-- [Character Selection Window](../Character-Selection-Window)
+- [Host Window / Game Settings](./Game-Settings)
+- [New Game Window](./New-Game-Window)
+- [Tools Window](./Tools-Window)
+- [Scoreboard Window](./Scoreboard-Window)
+- [Character Selection Window](./Character-Selection-Window)
 
 # Contributing
