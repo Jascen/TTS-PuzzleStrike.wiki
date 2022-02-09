@@ -1,4 +1,3 @@
-# Scoreboard Window
 ![Scoreboard Window](http://cloud-3.steamusercontent.com/ugc/1831278839098897074/9D509A450759A978213CD3AEB6B8778E2EF039C0/)
 
 ## Player
