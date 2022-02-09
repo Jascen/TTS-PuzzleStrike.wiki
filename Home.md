@@ -6,7 +6,7 @@
 ***
 
 # Getting Started
-- QuickStart
+- [QuickStart](./QuickStart)
 - [Character Selection](./Character-Selection-Window)
 - [Contributing](./Contributing)
 
