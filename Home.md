@@ -18,3 +18,4 @@
 - [Character Selection Window](./Character-Selection-Window)
 
 # Helpful Links
+- [Puzzle Strike Rulebook](https://static1.squarespace.com/static/50f14d35e4b0d70ab5fc4f24/t/53f858c5e4b01724194441bb/1408784581942/puzzlestrike_rulebook_7-3_web.pdf)
