@@ -7,8 +7,8 @@
 
 # Getting Started
 - QuickStart
-- Character Selection
-- Helpful Links
+- [Character Selection](./Character-Selection-Window)
+- [Contributing](./Contributing)
 
 # Scripted Features
 - [Host Window / Game Settings](./Game-Settings)
@@ -17,4 +17,4 @@
 - [Scoreboard Window](./Scoreboard-Window)
 - [Character Selection Window](./Character-Selection-Window)
 
-# Contributing
+# Helpful Links
