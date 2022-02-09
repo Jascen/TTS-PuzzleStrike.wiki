@@ -9,4 +9,4 @@ Automatically select all 10 bank chips at random.
 The host must clone and select bank chips manually.
 
 ### Beginner
-Automatically select all 10 bank chips based on the Rulebook's "First Game" (page 7).
+Automatically select all 10 bank chips based on the Rulebook's "First Game" (Page 7).
