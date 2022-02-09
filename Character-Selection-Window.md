@@ -1,4 +1,3 @@
-# Character Select Window
 ![Character Select Window](http://cloud-3.steamusercontent.com/ugc/1831278839098906605/CD2BA5A6DE5C918F227D62E8B99B1607E812A903/)
 
 ## Quick Select
