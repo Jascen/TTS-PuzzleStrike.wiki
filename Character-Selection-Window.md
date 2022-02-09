@@ -15,4 +15,5 @@ Show a random character.
 
 ## Select
 Select the currently displayed character for the game.
-> This will deal you the displayed character chips, 6x 1 Gems, 1x Crash Gem, and close the window.
+
+  `You will be dealt: your selected character's chips, 6x 1 Gems, 1x Crash Gem, and close the window.`
