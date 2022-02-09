@@ -1,5 +1,4 @@
-# Tools Window
-![Tools window](http://cloud-3.steamusercontent.com/ugc/1831278839098760121/F2172B16E5DA25A71CD106FEA387AB000BB7A6FC/)
+![Tools Window](http://cloud-3.steamusercontent.com/ugc/1831278839098760121/F2172B16E5DA25A71CD106FEA387AB000BB7A6FC/)
 
 ## Draw
 Draw to your max hand size.
