@@ -1,5 +1,4 @@
-# New Game Window
-![](http://cloud-3.steamusercontent.com/ugc/1831278839098834011/331DB0EA2B028D47F6E7B945E8ADF4AC1FBC3301/)
+![New Game Window](http://cloud-3.steamusercontent.com/ugc/1831278839098834011/331DB0EA2B028D47F6E7B945E8ADF4AC1FBC3301/)
 
 ## Bank Selection
 
