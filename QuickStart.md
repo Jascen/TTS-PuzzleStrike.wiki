@@ -1,8 +1,8 @@
 # Setup
-1. Host must choose the "Bank Selection" in the [New Game Window](../New-Game-Window) and press Start Game.
+1. Host must choose the "Bank Selection" in the [New Game Window](./New-Game-Window) and press Start Game.
 1. Players must choose a Color that is seated at the table.
-1. Players select their [Characters](../Character-Selection-Window).
-1. Host may configure [Settings](../Game-Settings) at any time.
+1. Players select their [Characters](./Character-Selection-Window).
+1. Host may configure [Settings](./Game-Settings) at any time.
 
 # Playing
 `Rulebook: (Page 8) Turns`
