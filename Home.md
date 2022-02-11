@@ -9,9 +9,9 @@
 - [QuickStart](./QuickStart)
 - [Character Selection](./Character-Selection-Window)
 - [Contributing](./Contributing)
-  - [Review open items](../../../issues)
-  - [Report a bug](../../../issues/new?assignees=&labels=&template=bug_report.md&title=%5BBUG%5D+)
-  - [Make a request](../../../issues/new?assignees=&labels=&template=feature_request.md&title=%5BREQUEST%5D+)
+  - [Review open items](../issues)
+  - [Report a bug](../issues/new?assignees=&labels=&template=bug_report.md&title=%5BBUG%5D+)
+  - [Make a request](../issues/new?assignees=&labels=&template=feature_request.md&title=%5BREQUEST%5D+)
 
 # Scripted Features
 - [Host Window / Game Settings](./Game-Settings)
