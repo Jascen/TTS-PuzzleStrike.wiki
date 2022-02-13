@@ -6,6 +6,7 @@
 ***
 
 # Getting Started
+- Subscribe to the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2750612180)
 - [QuickStart](./QuickStart)
 - [Character Selection](./Character-Selection-Window)
 - [Contributing](./Contributing)
