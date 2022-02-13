@@ -1,4 +1,4 @@
-![Tools Window](http://cloud-3.steamusercontent.com/ugc/1831278839098760121/F2172B16E5DA25A71CD106FEA387AB000BB7A6FC/)
+![Tools Window](http://cloud-3.steamusercontent.com/ugc/1831279364646470867/922C84D93D68FE8AF55BDDDBE825BC1052190C2B/)
 
 ## Draw
 Draw to your max hand size.
@@ -17,6 +17,11 @@ Announce the sum of Gems in your hand.
 Typically, this is used during the Buy phase to "prove" you have the money.
 
 `Note: Any played chips that +/- $ are not included in this message.`
+
+## See Bank
+![Bank Window](http://cloud-3.steamusercontent.com/ugc/1831279364646474055/A9CB3FE2ADB1D79993C1E2482735C22BF322EA6C/)
+
+Use this to easily view all the chips that were a part of the Bank this game.
 
 ## Cycle Discard
 Move your discard pile into your bag and shuffle it.
